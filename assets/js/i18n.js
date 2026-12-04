@@ -114,7 +114,28 @@ const translations = {
     "proj_hl_5": "Investissement sûr, valorisant et rentable",
     "proj_tag_ongoing": "En cours de réalisation",
     "proj_tag_completed": "Projet Réalisé",
-    "btn_download_brochure": "Télécharger la brochure PDF"
+    "btn_download_brochure": "Télécharger la brochure PDF",
+
+    // Abraj Aymen Al Khayr Brochure Content
+    "abraj_launch_badge": "Commercialisation Juillet 2025",
+    "abraj_brochure_tagline": "Projet Immobilier de Luxe au Cœur de Tanger",
+    "abraj_brochure_slogan": "« Pour une qualité de vie supérieure… »",
+    "abraj_location_badge": "Tanger — Village Sportif ZIATEN",
+    "abraj_offers_title": "Composition du Projet",
+    "abraj_offers_subtitle": "Découvrez les 4 typologies de biens proposées dans la brochure officielle d'Abraj Aymen Al Khayr",
+    "abraj_type_res_title": "Appartements Résidentiels",
+    "abraj_type_res_desc": "Appartements spacieux, lumineux et confortables, pensés pour offrir un cadre de vie harmonieux aux familles.",
+    "abraj_type_hotel_title": "Appartements Hôteliers",
+    "abraj_type_hotel_desc": "Résidences de haut standing alliant raffinement et rentabilité, idéales pour les séjours et l'investissement locatif.",
+    "abraj_type_office_title": "Bureaux Administratifs",
+    "abraj_type_office_desc": "Plateaux et bureaux modernes conçus pour les entreprises et professions libérales au cœur d'un pôle dynamique.",
+    "abraj_type_shop_title": "Locaux Commerciaux",
+    "abraj_type_shop_desc": "Espaces commerciaux en rez-de-chaussée bénéficiant d'une excellente visibilité et d'une forte affluence.",
+    "abraj_brochure_section_title": "Brochure Officielle du Projet",
+    "abraj_brochure_section_desc": "Consultez directement la brochure complète d'Abraj Aymen Al Khayr ou téléchargez-la au format PDF.",
+    "abraj_brochure_open": "Ouvrir en plein écran",
+    "abraj_brochure_contact_title": "Service Commercial — Abraj Aymen Al Khayr",
+    "abraj_brochure_developer": "Réalisé par Techniskane Promotion Immobilière"
   },
 
   ar: {
@@ -227,7 +248,28 @@ const translations = {
     "proj_hl_5": "استثمار آمن ومربح ذو عائد مضمون",
     "proj_tag_ongoing": "قيد الإنجاز",
     "proj_tag_completed": "مشروع منجز",
-    "btn_download_brochure": "تحميل الكتيب التعريفي (PDF)"
+    "btn_download_brochure": "تحميل الكتيب التعريفي (PDF)",
+
+    // Abraj Aymen Al Khayr Brochure Content
+    "abraj_launch_badge": "انطلاق عملية البيع يوليوز 2025",
+    "abraj_brochure_tagline": "مشروع عقاري فاخر بقلب مدينة طنجة",
+    "abraj_brochure_slogan": "« لجودة حياة أرقى.. »",
+    "abraj_location_badge": "طنجة — القرية الرياضية الزياتن (ZIATEN)",
+    "abraj_offers_title": "مكونات المشروع",
+    "abraj_offers_subtitle": "اكتشف الوحدات الأربع التي يقدمها مشروع أبراج أيمن الخير في الكتيب الرسمي",
+    "abraj_type_res_title": "شقق سكنية",
+    "abraj_type_res_desc": "شقق عصرية، واسعة ومشرقة صُممت لتوفر للعائلات أقصى درجات الراحة والرفاهية.",
+    "abraj_type_hotel_title": "شقق فندقية",
+    "abraj_type_hotel_desc": "إقامات فندقية راقية تجمع بين الفخامة والمردودية العالية، مثالية للإقامة أو الاستثمار.",
+    "abraj_type_office_title": "مكاتب إدارية",
+    "abraj_type_office_desc": "مكاتب مهنية حديثة في موقع استراتيجي حيوي يناسب الشركات والمهن الحرة.",
+    "abraj_type_shop_title": "محلات تجارية",
+    "abraj_type_shop_desc": "محلات تجارية بواجهات مميزة في الطابق الأرضي تضمن أعلى نسبة رؤية وإقبال.",
+    "abraj_brochure_section_title": "الكتيب التعريفي الرسمي للمشروع",
+    "abraj_brochure_section_desc": "تصفح الكتيب الرسمي لمشروع أبراج أيمن الخير مباشرة أو قم بتحميله بصيغة PDF.",
+    "abraj_brochure_open": "فتح بملء الشاشة",
+    "abraj_brochure_contact_title": "مصلحة المبيعات — أبراج أيمن الخير",
+    "abraj_brochure_developer": "منجز من طرف تكنيسكان للإنعاش العقاري (Techniskane)"
   },
 
   en: {
@@ -340,7 +382,28 @@ const translations = {
     "proj_hl_5": "Secure, high-yield investment opportunity",
     "proj_tag_ongoing": "Under Construction",
     "proj_tag_completed": "Completed Project",
-    "btn_download_brochure": "Download PDF Brochure"
+    "btn_download_brochure": "Download PDF Brochure",
+
+    // Abraj Aymen Al Khayr Brochure Content
+    "abraj_launch_badge": "Sales Launch July 2025",
+    "abraj_brochure_tagline": "Luxury Real Estate Project in the Heart of Tangier",
+    "abraj_brochure_slogan": "“For a higher quality of life…”",
+    "abraj_location_badge": "Tangier — ZIATEN Sports Village",
+    "abraj_offers_title": "Project Offering",
+    "abraj_offers_subtitle": "Explore the 4 property types featured in the official Abraj Aymen Al Khayr brochure",
+    "abraj_type_res_title": "Residential Apartments",
+    "abraj_type_res_desc": "Spacious, bright, modern apartments designed to provide families with lasting comfort and elegance.",
+    "abraj_type_hotel_title": "Serviced / Hotel Apartments",
+    "abraj_type_hotel_desc": "High-standing residences combining refinement and strong rental yield, ideal for stays or investment.",
+    "abraj_type_office_title": "Administrative Offices",
+    "abraj_type_office_desc": "Contemporary professional office spaces tailored for businesses in a strategic, vibrant hub.",
+    "abraj_type_shop_title": "Commercial Premises",
+    "abraj_type_shop_desc": "Ground-floor retail units with prime frontage visibility and high daily footfall.",
+    "abraj_brochure_section_title": "Official Project Brochure",
+    "abraj_brochure_section_desc": "Browse the full Abraj Aymen Al Khayr brochure directly below or download the PDF.",
+    "abraj_brochure_open": "Open Fullscreen",
+    "abraj_brochure_contact_title": "Sales Office — Abraj Aymen Al Khayr",
+    "abraj_brochure_developer": "Developed by Techniskane Promotion Immobilière"
   },
 
   es: {
@@ -453,15 +516,43 @@ const translations = {
     "proj_hl_5": "Inversión segura, rentable y de valor asegurado",
     "proj_tag_ongoing": "En construcción",
     "proj_tag_completed": "Proyecto Finalizado",
-    "btn_download_brochure": "Descargar folleto PDF"
+    "btn_download_brochure": "Descargar folleto PDF",
+
+    // Abraj Aymen Al Khayr Brochure Content
+    "abraj_launch_badge": "Comercialización Julio 2025",
+    "abraj_brochure_tagline": "Proyecto Inmobiliario de Lujo en el Corazón de Tánger",
+    "abraj_brochure_slogan": "« Para una mejor calidad de vida… »",
+    "abraj_location_badge": "Tánger — Villa Deportiva ZIATEN",
+    "abraj_offers_title": "Composición del Proyecto",
+    "abraj_offers_subtitle": "Descubre las 4 tipologías de inmuebles presentadas en el folleto oficial de Abraj Aymen Al Khayr",
+    "abraj_type_res_title": "Apartamentos Residenciales",
+    "abraj_type_res_desc": "Apartamentos modernos, amplios y luminosos diseñados para ofrecer el máximo confort familiar.",
+    "abraj_type_hotel_title": "Apartamentos Hoteleros",
+    "abraj_type_hotel_desc": "Residencias de alto standing que combinan elegancia y rentabilidad para estancias o inversión.",
+    "abraj_type_office_title": "Oficinas Administrativas",
+    "abraj_type_office_desc": "Espacios profesionales modernos concebidos para empresas en una ubicación estratégica.",
+    "abraj_type_shop_title": "Locales Comerciales",
+    "abraj_type_shop_desc": "Locales comerciales en planta baja con excelente visibilidad y gran afluencia.",
+    "abraj_brochure_section_title": "Folleto Oficial del Proyecto",
+    "abraj_brochure_section_desc": "Consulta directamente el folleto completo de Abraj Aymen Al Khayr o descárgalo en PDF.",
+    "abraj_brochure_open": "Abrir en pantalla completa",
+    "abraj_brochure_contact_title": "Oficina Comercial — Abraj Aymen Al Khayr",
+    "abraj_brochure_developer": "Realizado por Techniskane Promoción Inmobiliaria"
   }
 };
 
+const langFlagsSvg = {
+  fr: `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect width="8" height="24" x="0" fill="#0055A4"/><rect width="8" height="24" x="8" fill="#FFFFFF"/><rect width="8" height="24" x="16" fill="#EF4135"/></svg>`,
+  ar: `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect width="24" height="24" fill="#C1272D"/><polygon points="12,6.2 13.4,10.5 17.9,10.5 14.2,13.1 15.6,17.4 12,14.8 8.4,17.4 9.8,13.1 6.1,10.5 10.6,10.5" fill="none" stroke="#006233" stroke-width="1.35" stroke-linejoin="round"/></svg>`,
+  en: `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect width="24" height="24" fill="#012169"/><path d="M0 0L24 24M24 0L0 24" stroke="#FFFFFF" stroke-width="4.2"/><path d="M0 0L24 24M24 0L0 24" stroke="#C8102E" stroke-width="2"/><path d="M12 0V24M0 12H24" stroke="#FFFFFF" stroke-width="6.5"/><path d="M12 0V24M0 12H24" stroke="#C8102E" stroke-width="3.8"/></svg>`,
+  es: `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect width="24" height="6" y="0" fill="#AA151B"/><rect width="24" height="12" y="6" fill="#F1BF00"/><rect width="24" height="6" y="18" fill="#AA151B"/><rect width="3.5" height="4.5" x="5.5" y="9.75" rx="0.8" fill="#AA151B" opacity="0.85"/></svg>`
+};
+
 const langMeta = {
-  fr: { label: "Français", flag: "🇫🇷", dir: "ltr", code: "fr" },
-  ar: { label: "العربية", flag: "🇲🇦", dir: "rtl", code: "ar" },
-  en: { label: "English", flag: "🇬🇧", dir: "ltr", code: "en" },
-  es: { label: "Español", flag: "🇪🇸", dir: "ltr", code: "es" }
+  fr: { label: "Français", flag: "🇫🇷", flagSvg: langFlagsSvg.fr, dir: "ltr", code: "fr" },
+  ar: { label: "العربية", flag: "🇲🇦", flagSvg: langFlagsSvg.ar, dir: "rtl", code: "ar" },
+  en: { label: "English", flag: "🇬🇧", flagSvg: langFlagsSvg.en, dir: "ltr", code: "en" },
+  es: { label: "Español", flag: "🇪🇸", flagSvg: langFlagsSvg.es, dir: "ltr", code: "es" }
 };
 
 /**
@@ -526,15 +617,23 @@ function setLanguage(lang) {
     }
   });
 
-  // Update active label in language dropdown
+  // Update active label in language dropdown with crisp SVG flag & chevron
+  const chevronSvg = `<svg class="lang-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 7.5L10 12L14.5 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const checkSvg = `<svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.5 6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
   const currentLangDisplays = document.querySelectorAll(".current-lang-display");
   currentLangDisplays.forEach((el) => {
-    el.innerHTML = `<span class="lang-flag">${meta.flag}</span> <span class="lang-name">${meta.label}</span> <i class="fa fa-angle-down"></i>`;
+    el.innerHTML = `<span class="lang-flag-svg">${meta.flagSvg}</span><span class="lang-name">${meta.label}</span>${chevronSvg}`;
   });
 
   const langItems = document.querySelectorAll(".lang-dropdown-item");
   langItems.forEach((btn) => {
-    if (btn.getAttribute("data-lang") === lang) {
+    const itemCode = btn.getAttribute("data-lang");
+    const itemMeta = langMeta[itemCode];
+    if (itemMeta) {
+      btn.innerHTML = `<span class="lang-item-left"><span class="lang-flag-svg">${itemMeta.flagSvg}</span><span class="lang-item-label">${itemMeta.label}</span></span><span class="lang-item-check" aria-hidden="true">${checkSvg}</span>`;
+    }
+    if (itemCode === lang) {
       btn.classList.add("active");
     } else {
       btn.classList.remove("active");
