@@ -648,15 +648,28 @@ function setLanguage(lang) {
   }
 }
 
+/**
+ * Keep footer copyright year range dynamic (e.g., 2026-2027)
+ */
+function updateDynamicCopyright() {
+  const currentYear = new Date().getFullYear();
+  const rangeText = `${currentYear}-${currentYear + 1}`;
+  document.querySelectorAll(".copyright-year").forEach((el) => {
+    el.textContent = rangeText;
+  });
+}
+
 // Global initialization
 if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", () => {
     const current = getCurrentLang();
     setLanguage(current);
+    updateDynamicCopyright();
   });
 } else {
   const current = getCurrentLang();
   setLanguage(current);
+  updateDynamicCopyright();
 }
 
 // Global click handler for language links

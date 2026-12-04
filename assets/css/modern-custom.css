@@ -897,30 +897,99 @@ html[dir="rtl"] .gallery-badge {
    ========================================================================== */
 .wa-float {
   position: fixed;
-  right: 22px;
-  bottom: 22px;
-  width: 58px;
-  height: 58px;
+  right: 24px;
+  bottom: 24px;
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  background: linear-gradient(145deg, #2EE573 0%, #25D366 48%, #128C7E 100%);
+  border: 2px solid rgba(255, 255, 255, 0.28);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none !important;
-  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+  box-shadow: 0 10px 26px rgba(37, 211, 102, 0.42), 0 4px 10px rgba(0, 0, 0, 0.2), inset 0 1.5px 0 rgba(255, 255, 255, 0.38);
   z-index: 9999;
-  transition: var(--transition);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+.wa-float::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(37, 211, 102, 0.55);
+  animation: waPulse 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+  pointer-events: none;
+}
+
+.wa-float::after {
+  content: attr(aria-label);
+  position: absolute;
+  right: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  background: rgba(9, 21, 31, 0.94);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(62, 174, 171, 0.4);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+html[dir="rtl"] .wa-float::after {
+  right: auto;
+  left: calc(100% + 14px);
+  transform: translateY(-50%) translateX(-6px);
 }
 
 .wa-float:hover {
-  transform: translateY(-4px) scale(1.05);
-  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
+  transform: translateY(-4px) scale(1.07);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.58), 0 6px 14px rgba(0, 0, 0, 0.25), inset 0 1.5px 0 rgba(255, 255, 255, 0.48);
+}
+
+.wa-float:hover::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+.wa-float:hover .wa-icon {
+  transform: scale(1.08);
 }
 
 .wa-icon {
-  width: 30px;
-  height: 30px;
+  width: 31px;
+  height: 31px;
   fill: #FFFFFF;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.18));
+  transition: transform 0.25s ease;
+}
+
+@keyframes waPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.32);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.32);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .wa-float::after {
+    display: none;
+  }
 }
 
 .route-float {
