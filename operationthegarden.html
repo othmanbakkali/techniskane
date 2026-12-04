@@ -1,24 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr" dir="ltr">
 <head>
 	<meta charset="utf-8">
-	<meta name="viewport"    content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="abrajaymenalkhayr TANGER Projet IMMOBILIER HAUT STANDING MOYEN STANDING">
-	<meta name="author"      content="othman bakkali yedri)">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Casablanca Opération The Garden - Projet Mixte Haut Standing Techniscan">
+	<meta name="author" content="othman bakkali yedri">
 	
-	<title>Techniscan - Promotion Immobilière</title>
+	<title>Techniscan - Casablanca Opération The Garden</title>
 
-	<link rel="shortcut icon" href="assets/images/gt_favicon.png">
+	<!-- Favicon -->
+	<link rel="icon" type="image/png" href="assets/images/favicon.png">
+	<link rel="shortcut icon" href="assets/images/favicon.png" type="image/png">
+	<link rel="apple-touch-icon" href="assets/images/favicon.png">
 	
-	<link rel="stylesheet" media="screen" href="http://fonts.googleapis.com/css?family=Open+Sans:300,400,700">
+	<!-- Bootstrap & Font Awesome -->
 	<link rel="stylesheet" href="assets/css/bootstrap.min.css">
 	<link rel="stylesheet" href="assets/css/font-awesome.min.css">
 
-	<!-- Custom styles for our template -->
-	<link rel="stylesheet" href="assets/css/bootstrap-theme.css" media="screen" >
+	<!-- Custom & Modern Luxury Styles -->
+	<link rel="stylesheet" href="assets/css/bootstrap-theme.css" media="screen">
 	<link rel="stylesheet" href="assets/css/main.css">
+	<link rel="stylesheet" href="assets/css/modern-custom.css">
 
-	<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+	<!-- HTML5 shim and Respond.js IE8 support -->
 	<!--[if lt IE 9]>
 	<script src="assets/js/html5shiv.js"></script>
 	<script src="assets/js/respond.min.js"></script>
@@ -27,184 +31,225 @@
 
 <body>
 	<!-- Fixed navbar -->
-	<div class="navbar navbar-inverse navbar-fixed-top headroom" >
+	<nav class="navbar navbar-inverse navbar-fixed-top headroom" role="navigation">
 		<div class="container">
 			<div class="navbar-header">
 				<!-- Button for smallest screens -->
-				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse"><span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
-				<a class="navbar-brand" href="index.html"><img src="assets/images/logo.png" alt="Progressus HTML5 template"></a>
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse" aria-label="Toggle navigation">
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<a class="navbar-brand" href="index.html">
+					<img src="assets/images/logo.png" alt="Techniscan Logo">
+				</a>
 			</div>
+			
 			<div class="navbar-collapse collapse">
 				<ul class="nav navbar-nav pull-right">
-					<li ><a href="index.html">Accueil</a></li>
-					<li ><a href="about.html">Qui sommes nous?</a></li>
+					<li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+					<li><a href="about.html" data-i18n="nav_about">Qui sommes nous?</a></li>
 					<li class="dropdown active">
-						<a href="#"  class="dropdown-toggle" data-toggle="dropdown">Nos Projets <b class="caret"></b></a>
+						<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+							<span data-i18n="nav_projects">Nos Projets</span> <b class="caret"></b>
+						</a>
 						<ul class="dropdown-menu">
-							<li ><a href="abrajaymenalkhayr.html">ABRAJ AYMEN AL-KHAYR</a></li>
-							<li><a href="nejmasidimoumen.html">CASABLANCA - NEJMA SIDI MOUMEN</a></li>
-							<li><a href="ahlamsakane.html">CASABLANCA - AHLAM SAKANE</a></li>
-							<li class="active"><a href="operationthegarden.html">CASABLANCA - OPERATION THE GARDEN</a></li>
-							<li><a href="riadahlsala.html">Salé TABREKT - RYAD AHL SALA</a></li>
-							<li><a href="wilayamediouna.html">WILAYA DU GRAND CASABLANCA - SETTAT - "Province de Mediouna"</a></li>
-							
-							
+							<li><a href="abrajaymenalkhayr.html" data-i18n="proj_tanger">ABRAJ AYMEN AL-KHAYR - Tanger</a></li>
+							<li><a href="nejmasidimoumen.html" data-i18n="proj_nejma">CASABLANCA - NEJMA SIDI MOUMEN</a></li>
+							<li><a href="ahlamsakane.html" data-i18n="proj_ahlam">CASABLANCA - AHLAM SAKANE</a></li>
+							<li class="active"><a href="operationthegarden.html" data-i18n="proj_garden">CASABLANCA - OPERATION THE GARDEN</a></li>
+							<li><a href="riadahlsala.html" data-i18n="proj_sala">Salé TABREKT - RYAD AHL SALA</a></li>
+							<li><a href="wilayamediouna.html" data-i18n="proj_wilaya">WILAYA DU GRAND CASABLANCA - SETTAT - "Province de Mediouna"</a></li>
 						</ul>
 					</li>
-					<li ><a href="contact.html">Contact</a></li>
-					<!--<li><a class="btn" href="signin.html">SIGN IN / SIGN UP</a></li>-->
+					<li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+
+					<!-- Modern Language Selector -->
+					<li class="dropdown lang-dropdown-wrapper">
+						<a href="#" class="dropdown-toggle lang-btn-current current-lang-display" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+							<span class="lang-flag">🇫🇷</span> <span class="lang-name">Français</span> <i class="fa fa-angle-down"></i>
+						</a>
+						<ul class="dropdown-menu lang-menu">
+							<li><a href="#" class="lang-dropdown-item" data-lang="fr"><span class="lang-flag">🇫🇷</span> Français</a></li>
+							<li><a href="#" class="lang-dropdown-item" data-lang="ar"><span class="lang-flag">🇲🇦</span> العربية</a></li>
+							<li><a href="#" class="lang-dropdown-item" data-lang="en"><span class="lang-flag">🇬🇧</span> English</a></li>
+							<li><a href="#" class="lang-dropdown-item" data-lang="es"><span class="lang-flag">🇪🇸</span> Español</a></li>
+						</ul>
+					</li>
 				</ul>
 			</div><!--/.nav-collapse -->
 		</div>
-	</div> 
+	</nav> 
 	<!-- /.navbar -->
+
+	<!-- Floating WhatsApp Button -->
+	<a href="https://wa.me/212665949845?text=Bonjour%20!"
+	   class="wa-float"
+	   data-i18n-aria="whatsapp_tooltip"
+	   aria-label="Contacter sur WhatsApp"
+	   target="_blank" rel="noopener">
+		<svg viewBox="0 0 32 32" class="wa-icon" aria-hidden="true">
+			<path d="M19.1 17.1c-.3-.2-1.6-.8-1.8-.9s-.4-.2-.6.2-.7.9-.8 1c-.1.1-.3.2-.6.1a6.9 6.9 0 0 1-2-1.2 7.2 7.2 0 0 1-1.3-1.6c-.1-.3 0-.5.1-.6l.3-.4c.1-.1.1-.3.2-.4s0-.3 0-.4 0-.4-.2-.6-.6-1.5-.8-2-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3a2.7 2.7 0 0 0-.9 2c0 1.2.8 2.4.9 2.5s1.6 2.5 3.9 3.5 2.3.6 2.7.7h.6c.2 0 .4 0 .6-.3s.8-1 .9-1.4.1-.7 0-.8zM16 3a13 13 0 0 0-11 19.7L4 29l6.5-1.7A13 13 0 1 0 16 3zm7.6 20.6a10.4 10.4 0 0 1-5.4 2.9 10.5 10.5 0 0 1-7.8-1.2l-.6-.3-3.8 1 1-3.7-.3-.6a10.5 10.5 0 0 1 9.7-15.5 10.4 10.4 0 0 1 7.4 17.4z"/>
+		</svg>
+	</a>
+
+	<!-- Floating Itinerary Button -->
+	<a id="route-btn" class="route-float" aria-label="Ouvrir l’itinéraire">
+		<svg viewBox="0 0 24 24" class="route-icon" aria-hidden="true">
+			<path d="M12 2C8.7 2 6 4.7 6 8c0 5 6 14 6 14s6-9 6-14c0-3.3-2.7-6-6-6zm0 8.5A2.5 2.5 0 1 1 12 5a2.5 2.5 0 0 1 0 5z"/>
+		</svg>
+		<span data-i18n="btn_route">Itinéraire GPS</span>
+	</a>
 
 	<header id="head" class="secondary"></header>
 
-	<!-- container -->
-	<div class="container">
-
+	<!-- Container -->
+	<div class="container" style="margin-top: 30px;">
 		<ol class="breadcrumb">
-			<li><a href="index.html">Accueil</a></li>
-			<li class="active">Nos projets</li>
+			<li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+			<li><a href="abrajaymenalkhayr.html" data-i18n="nav_projects">Nos projets</a></li>
+			<li class="active">Opération The Garden (Casablanca)</li>
 		</ol>
 
 		<div class="row">
-			
 			<!-- Article main content -->
 			<article class="col-sm-8 maincontent">
 				<header class="page-header">
-					<h1 class="page-title">Nos Projets Réalisés</h1>
+					<div class="hero-badge" style="margin-bottom:10px; background:var(--teal-soft); color:var(--teal-dark); border-color:var(--teal-primary);">
+						<i class="fa fa-check-circle"></i> <span data-i18n="proj_tag_completed">Projet Réalisé</span>
+					</div>
+					<h1 class="page-title" style="font-size:30px;">Casablanca – Opération The Garden</h1>
 				</header>
 				
-<!-- OPÉRATION THE GARDEN -->
-<h3><b>Opération The Garden</b></h3>
-<p class="h-body text-justify">
-	<img src="assets/images/thegarden.png" alt="The Garden" class="img-rounded pull-right" width="300">
-	<b>The Garden</b> est un projet immobilier mixte implanté sur la route d’El Jadida à Casablanca,
-	s’étendant sur une superficie de 7 458,57 m². Il combine des appartements haut standing,
-	des bureaux modernes, des commerces de proximité, un parking sur deux niveaux et de généreux espaces verts.
-	L’architecture contemporaine du projet privilégie confort, fonctionnalité et qualité de vie.
-</p></article>
-			
-			
-			<!-- /Article -->
+				<div style="margin-bottom:25px;">
+					<img src="assets/images/thegarden.png" alt="The Garden Casablanca" class="img-rounded pull-right" style="max-width:320px; margin: 0 0 15px 15px; border-radius:14px; box-shadow:var(--shadow-md);">
+					<p style="font-size:15.5px; line-height:1.8; text-align:justify;">
+						<strong>The Garden</strong> est un projet immobilier mixte d’envergure implanté sur la route d’El Jadida à Casablanca, s’étendant sur une superficie remarquable de 7 458,57 m².
+					</p>
+					<p style="font-size:15.5px; line-height:1.8; text-align:justify;">
+						Il combine harmonieusement des appartements haut standing, des bureaux contemporains, des commerces de proximité, un parking sur deux niveaux et de généreux espaces verts aménagés. L’architecture moderne du projet privilégie confort, fonctionnalité et bien-être quotidien.
+					</p>
+				</div>
+				<div class="clearfix"></div>
+
+				<div class="quote-card" style="margin:25px 0; padding:20px;">
+					<p style="font-size:15px; font-weight:600; color:var(--navy-deep); margin:0;">
+						🌿 Superficie 7 458 m² | Appartements haut standing | Bureaux & Commerces | Espaces verts
+					</p>
+				</div>
+			</article>
 			
 			<!-- Sidebar -->
 			<aside class="col-sm-4 sidebar sidebar-right">
-
 				<div class="widget">
-					<h4>Nos domaines d'expertise</h4>
-					<ul class="list-unstyled list-spaces">
-						<li><a href="">OPÉRATIONS IMMOBILIÈRES</a><br><span class="small text-muted">Développement, gestion et valorisation de projets immobiliers, de la conception à la commercialisation, dans le respect des normes de qualité et de durabilité.</span></li>
-						<li><a href="">GESTION DE LA COPROPRIÉTÉ</a><br><span class="small text-muted">Administration et gestion technique, financière et juridique des copropriétés, avec un suivi rigoureux pour assurer la pérennité des biens et la satisfaction des copropriétaires.</span></li>
+					<h4 class="widget-title" data-i18n="sidebar_expertise_title">Nos Domaines d'Expertise</h4>
+					<ul class="list-unstyled list-spaces" style="font-size:14px;">
+						<li style="margin-bottom:18px;">
+							<strong style="color:var(--navy-deep);"><i class="fa fa-building-o" style="color:var(--teal-primary); margin-right:6px;"></i> <span data-i18n="sidebar_exp_1_title">OPÉRATIONS IMMOBILIÈRES</span></strong><br>
+							<span class="text-muted" data-i18n="sidebar_exp_1_desc">Développement, gestion et valorisation de projets immobiliers, de la conception à la commercialisation.</span>
+						</li>
+						<li style="margin-bottom:18px;">
+							<strong style="color:var(--navy-deep);"><i class="fa fa-shield" style="color:var(--teal-primary); margin-right:6px;"></i> <span data-i18n="sidebar_exp_2_title">GESTION DE LA COPROPRIÉTÉ</span></strong><br>
+							<span class="text-muted" data-i18n="sidebar_exp_2_desc">Administration technique, financière et juridique rigoureuse pour la valorisation durable de vos biens.</span>
+						</li>
 					</ul>
 				</div>
 
+				<div class="widget" style="background: linear-gradient(135deg, var(--navy-deep) 0%, var(--teal-dark) 100%); color:#ffffff;">
+					<h4 style="color:#ffffff; border-bottom-color:var(--teal-accent);"><i class="fa fa-envelope" style="color:var(--teal-accent); margin-right:6px;"></i> <span data-i18n="sidebar_cta_title">Envie d'en savoir plus ?</span></h4>
+					<p style="color:#CBD5E1; font-size:14px;" data-i18n="sidebar_cta_desc">Nos conseillers vous accueillent pour vous présenter l'ensemble de nos programmes.</p>
+					<a href="contact.html" class="btn-luxury-primary" style="width:100%; justify-content:center; margin-top:10px;">
+						<span data-i18n="hero_btn_contact">Nous contacter</span>
+					</a>
+				</div>
 			</aside>
-		
-			<!-- /Sidebar -->
-
 		</div>
-		<!-- /container -->
-	
-	</div>
+	</div>	<!-- /container -->
 
-
-
-	<footer id="footer" class="top-space">
-
+	<!-- Modern Footer -->
+	<footer id="footer">
 		<div class="footer1">
 			<div class="container">
 				<div class="row">
-					
-					<div class="col-md-3 widget">
-						<h3 class="widget-title">Contact</h3>
+					<div class="col-md-4 col-sm-6 widget">
+						<h3 class="widget-title" data-i18n="footer_contact_title">Contactez-nous</h3>
 						<div class="widget-body">
-							<p>+212 665 94 98 70<br>
-								<a href="mailto:#">techniscan.contact@gmail.com</a><br>
-								<br>
-								Lot. Diamant Vert, RCE Ichrak, Imm. 27, 2 éme étage, APT. 15, 20000 Casablanca, Maroc.
-							</p>	
+							<p><i class="fa fa-phone" style="color:var(--teal-accent); margin-right:8px;"></i> <span data-i18n="footer_phone">+212 665 94 98 70 / +212 665 94 98 45</span></p>
+							<p><i class="fa fa-envelope" style="color:var(--teal-accent); margin-right:8px;"></i> <a href="mailto:techniscan.contact@gmail.com" data-i18n="footer_email">techniscan.contact@gmail.com</a></p>
+							<p><i class="fa fa-map-marker" style="color:var(--teal-accent); margin-right:8px;"></i> <span data-i18n="footer_address">Lot. Diamant Vert, RCE Ichrak, Imm. 27, 2 éme étage, APT. 15, 20000 Casablanca, Maroc.</span></p>
 						</div>
 					</div>
 
-					<div class="col-md-3 widget">
-						<h3 class="widget-title">Follow us</h3>
+					<div class="col-md-5 col-sm-6 widget">
+						<h3 class="widget-title" data-i18n="footer_about_title">Techniscan</h3>
 						<div class="widget-body">
-							<p class="follow-me-icons clearfix">
-								<div style="text-align:center; margin-top:30px;">
- <a href="https://web.facebook.com/people/Abraj-Aymen-Al-Khayr/61579174392303/" target="_blank" style="text-decoration: none; color: #3b5998;">
-    <i class="fa fa-facebook fa-2x" style="margin: 0 10px;"></i>
-  </a>
-
-  <!-- Instagram -->
-  <a href="https://www.instagram.com/abrajaymenalkhayr/" target="_blank" style="text-decoration: none; color: #E4405F;">
-    <i class="fa fa-instagram fa-2x" style="margin: 0 10px;"></i>
-  </a>
-</div>
-							</p>	
+							<p data-i18n="footer_about_desc">Techniscan — Votre confort, notre engagement. Leader dans la promotion et le développement de projets immobiliers de prestige au Maroc.</p>
 						</div>
 					</div>
 
-					<div class="col-md-6 widget">
-						<h3 class="widget-title">Techniscan</h3>
-						<div class="widget-body">
-							
-							<p>Techniscan — Votre confort, notre engagement.</p>
+					<div class="col-md-3 col-sm-12 widget">
+						<h3 class="widget-title" data-i18n="footer_follow_title">Suivez-nous</h3>
+						<div class="footer-social-group">
+							<a href="https://web.facebook.com/people/Abraj-Aymen-Al-Khayr/61579174392303/" target="_blank" rel="noopener" class="footer-social-link" aria-label="Facebook">
+								<i class="fa fa-facebook"></i>
+							</a>
+							<a href="https://www.instagram.com/abrajaymenalkhayr/" target="_blank" rel="noopener" class="footer-social-link" aria-label="Instagram">
+								<i class="fa fa-instagram"></i>
+							</a>
+							<a href="https://wa.me/212665949845?text=Bonjour%20!" target="_blank" rel="noopener" class="footer-social-link" aria-label="WhatsApp">
+								<svg viewBox="0 0 32 32" class="footer-social-svg" aria-hidden="true">
+									<path d="M19.1 17.1c-.3-.2-1.6-.8-1.8-.9s-.4-.2-.6.2-.7.9-.8 1c-.1.1-.3.2-.6.1a6.9 6.9 0 0 1-2-1.2 7.2 7.2 0 0 1-1.3-1.6c-.1-.3 0-.5.1-.6l.3-.4c.1-.1.1-.3.2-.4s0-.3 0-.4 0-.4-.2-.6-.6-1.5-.8-2-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3a2.7 2.7 0 0 0-.9 2c0 1.2.8 2.4.9 2.5s1.6 2.5 3.9 3.5 2.3.6 2.7.7h.6c.2 0 .4 0 .6-.3s.8-1 .9-1.4.1-.7 0-.8zM16 3a13 13 0 0 0-11 19.7L4 29l6.5-1.7A13 13 0 1 0 16 3zm7.6 20.6a10.4 10.4 0 0 1-5.4 2.9 10.5 10.5 0 0 1-7.8-1.2l-.6-.3-3.8 1 1-3.7-.3-.6a10.5 10.5 0 0 1 9.7-15.5 10.4 10.4 0 0 1 7.4 17.4z"/>
+								</svg>
+							</a>
 						</div>
 					</div>
-
-				</div> <!-- /row of widgets -->
+				</div>
 			</div>
 		</div>
 
 		<div class="footer2">
 			<div class="container">
 				<div class="row">
-					
-					<div class="col-md-5 widget">
-							<div class="widget-body">
-								<p class="simplenav">
-									<a href="index.html">Accueil</a> | 
-									<a href="about.html">Qui Sommes nous?</a> |
-									<a href="abrajaymenalkhayr.html">Nos Projets</a> |
-									<a href="contact.html">Contact</a> 
-								</p>
-							</div>
+					<div class="col-md-6 col-sm-12">
+						<p class="simplenav">
+							<a href="index.html" data-i18n="nav_home">Accueil</a> | 
+							<a href="about.html" data-i18n="nav_about">Qui Sommes nous?</a> |
+							<a href="abrajaymenalkhayr.html" data-i18n="nav_projects">Nos Projets</a> |
+							<a href="contact.html" data-i18n="nav_contact">Contact</a> 
+						</p>
 					</div>
 
-					<div class="col-md-6 widget">
-						<div class="widget-body">
-							<p class="text-right">
-								Copyright © 2025 www.techniscane.com - All Rights Reserved. 
-							</p>
-						</div>
+					<div class="col-md-6 col-sm-12 text-right">
+						<p>
+							Copyright © 2025-2026 <a href="https://www.techniscan.ma" style="color:var(--teal-accent);">www.techniscan.ma</a> - <span data-i18n="footer_rights">Tous droits réservés.</span>
+						</p>
 					</div>
-
-				</div> <!-- /row of widgets -->
+				</div>
 			</div>
 		</div>
 	</footer>	
 		
-
-
-
-
-	<!-- JavaScript libs are placed at the end of the document so the pages load faster -->
-<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+	<!-- JavaScript Libraries -->
+	<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
 	<script src="assets/js/headroom.min.js"></script>
 	<script src="assets/js/jQuery.headroom.min.js"></script>
 	<script src="assets/js/template.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-11S2R9DKQC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+	<script src="assets/js/i18n.js"></script>
+	
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-11S2R9DKQC"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-11S2R9DKQC');
 
-  gtag('config', 'G-11S2R9DKQC');
-</script>
+		const DEST_LAT = 35.73777, DEST_LNG = -5.86548;
+		document.getElementById('route-btn').addEventListener('click', function (e) {
+			e.preventDefault();
+			window.open(`https://www.google.com/maps/dir/?api=1&origin=Current+Location&destination=${DEST_LAT},${DEST_LNG}&travelmode=driving`, '_blank');
+		});
+	</script>
 </body>
 </html>
