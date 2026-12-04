@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Exclure les fichiers modèles et brouillons
+Disallow: /sidebar-right.html
+Disallow: /signin.html
+Disallow: /signup.html
+Disallow: /EN%20cours/
+Disallow: /EN cours/
+
+Sitemap: https://www.techniscan.ma/sitemap.xml
